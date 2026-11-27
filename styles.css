@@ -1,0 +1,143 @@
+* {
+    /** o asteristico significa TUDO faz altercao em todos os itens da tela**/
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Bangers", system-ui;
+
+}
+
+html {
+    height: 100%
+        /** altura que o html ocupa na tela que e de 100%**/
+}
+
+
+
+body {
+
+    /** aqui e o corpo do site onde podemos acrescentar uma img de fundo **/
+
+
+    background-image: url("./img/background2.jpg");
+    background-size: cover;
+    /**faz a imagem de fundo preencher a área inteira, mesmo que parte 
+    dela fique cortada para não sobrar espaço vazio. **/
+    background-position: center;
+    /**coloca a imagem no meio, para o corte ficar 
+    equilibrado dos lados.**/
+
+}
+
+.nome {
+
+    font-size: 360px;
+    color: palevioletred;
+    position: absolute;
+    text-align: center;
+    /** deixa o texto no centro text align e alinhamento de texto deixa o texto alinhado no centro**/
+    bottom: 400px;
+    /** baixo altura que o texto fica da parte de cima da tela**/
+    width: 100%;
+    /** o tamanho que o texto usa a tela ou seja a tela total **/
+    font-family: "Bangers", system-ui;
+   text-shadow: 
+    0 0 7px #fff,
+    0 0 10px #fff,
+    0 0 21px #fff,
+    0 0 42px #0fa,
+    0 0 82px #0fa;
+
+
+}
+
+.personagem {
+
+    /** exemplo de como deixar um obt alinhado no meio centralizado, usando direita, esquerda e baixo para
+    empurrar ela para o centro**/
+    position: absolute;
+    /**e a posicao da tela**/
+    bottom: 0;
+    /**bottom e traducao de BAIXO jogar o obj para o final da tela onde a posicao e igual a zero**/
+    left: 0;
+    /** direita esta no zero e esquerda esta no zero entao a imagem obriga a esta no centro**/
+    right: 0;
+    /** esquerda **/
+    margin: auto;
+
+    height: 600px;
+    /** altura **/
+
+}
+
+.textos {
+    position: absolute;
+    bottom: 40px;
+    /** aultura da parte de baixo**/
+    left: 40px;
+
+}
+
+.selecione {
+    font-size: 26px;
+    /** tamanho da fonte **/
+    color: yellow;
+
+}
+
+h1 {
+    font-size: 72px;
+    color: aliceblue;
+    font-family: "Bangers", system-ui;
+
+
+
+
+
+}
+
+.escolha {
+    font-size: 15px;
+    color: white;
+
+}
+
+.botoes {
+    position: absolute;
+
+    display: flex;
+    /** a caixa fica flexial**/
+    justify-content: center;
+    /** alinhar na vertical**/
+    align-items: center;
+    /** alinhar na horizantal**/
+    bottom: 50px;
+
+    width: 100%;
+    /** ele so vem pro centro quando eu digo pra ele que ele pode tomar conta da pagina toda nao so do espaco da caixa dele**/
+    gap: 20px;
+    /** gap e o espacamento entre os objetos **/
+
+}
+
+.avatar {
+    height: 40px;
+    /** altura **/
+    width: 60px;
+    /** largura **/
+    border-radius: 50%;
+    /** para ficar redondo**/
+    border: 2px solid #f6f4f4;
+    object-fit: cover;
+    /** como o objeto se encaixa dentro **/
+    object-position: top;
+    /** posicao de onde fica o objto como e topo ele fica pra cima**/
+
+
+}
+
+.aperte {
+    background-color: yellow;
+    padding: 15px;
+    /** padding e o espacamento do lado de dentro **/
+    border-radius: 50%;
+}

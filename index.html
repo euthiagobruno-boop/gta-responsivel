@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="Pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu#1Projeto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+
+
+</head>
+
+<body>
+    <p class="nome">Lucia</p>
+
+    <img class="personagem" src="./img/lucia.png">
+    <div class="textos">
+        <p class="selecione">Selecione o seu personagem</p>
+        <h1>Não e apenas <br> um jogo</h1>
+        <p class="escolha">Escolha uma lenda de DEvCity. Ou tire uma self e vire uma.</p>
+    </div>
+
+    <div class="botoes">
+        <img onclick="trocarPersonagem('Lucia' , './img/lucia.png','#ff3cac')" class="avatar" src="./img/lucia.png" alt="imagem lucia ">
+        <img onclick="trocarPersonagem('Jason','./img/jason.png', '#00b2c9' )" class="avatar" src="./img/jason.png" alt="imagem jason">
+        <img onclick="trocarPersonagem('Cj','./img/cj.png','#7ed37e')" class="avatar" src="./img/cj.png" alt="imagem Cj">
+        <img onclick="trocarPersonagem('GAGA' , './img/GAGAG.png','#C0C0C0')" class="avatar" src="./img/GAGAG.png" alt="imagem lucia ">
+            
+        <!-- Botão principal da Câmera -->
+        <button onclick="abrirCamera()" class="aperte">
+            <img src="./img/icons8-câmera-da-maçã-50.png" alt="Abrir Câmera">
+        </button>
+
+        <!-- Container da Webcam (Aparece centralizado quando ativado) -->
+        <div id="container-webcam" style="display: none; margin-top: 15px;">
+            <video id="videoArea" autoplay playsinline style="width: 100%; max-width: 300px; border-radius: 10px; border: 2px solid #ff3cac;"></video>
+            <br>
+            <button onclick="tirarFotoEGerarAnime()" style="padding: 10px 20px; background-color: #ff3cac; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; margin-top: 5px;">
+                Tirar Foto e Virar Anime 🪄
+            </button>
+        </div>
+
+        <!-- Canvas invisível para capturar o frame da foto -->
+        <canvas id="canvasArea" style="display: none;"></canvas>
+    </div>
+
+    
+</body>
+
+<script src="./scripts.js"></script>
+
+
+
+</html>
