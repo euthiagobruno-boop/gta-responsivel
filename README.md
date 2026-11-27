@@ -28,6 +28,25 @@ Este projeto foi desenvolvido como parte dos meus estudos de desenvolvimento Fro
   <img align="center" alt="JavaScript" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
 </div>
 
+<table>
+  <tr>
+    <td><img src="https://github.com/euthiagobruno-boop/gpt/blob/master/assets/Captura%20de%20tela%202026-11-27%20151134.png?raw=true" width="100%" /></td>
+    <td><img src="https://github.com/euthiagobruno-boop/gpt/blob/master/assets/Captura%20de%20tela%202026-11-27%20151058.png?raw=true" width="100%" /></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/euthiagobruno-boop/gpt/blob/master/assets/Captura%20de%20tela%202026-11-27%20154254.png?raw=true" width="100%" /></td>
+    <td><img src="https://github.com/euthiagobruno-boop/gpt/blob/master/assets/Captura%20de%20tela%202026-11-27%20154239.png?raw=true" width="100%" /></td>
+  </tr>
+</table>
+<br>
+<img src="https://github.com/euthiagobruno-boop/gpt/blob/master/assets/Captura%20de%20tela%202026-11-27%20151134.png?raw=true" />
+<img src="https://github.com/euthiagobruno-boop/gpt/blob/master/assets/Captura%20de%20tela%202026-11-27%20151058.png?raw=true" />
+<img src="https://github.com/euthiagobruno-boop/gpt/blob/master/assets/Captura%20de%20tela%202026-11-27%20154254.png?raw=true" />
+<img src="https://github.com/euthiagobruno-boop/gpt/blob/master/assets/Captura%20de%20tela%202026-11-27%20154239.png?raw=true" />
+<br>
+
+
+
 ## 👨‍💻 Autor
 Desenvolvido por **Thiago Silva Melo**  
 Estudante de Desenvolvimento Front-End no [DevClub](https://www.devclub.com.br/).
